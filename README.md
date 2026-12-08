@@ -131,34 +131,6 @@ Android app that flags scam calls on the phone and fact-checks news with a shake
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://crypto-training.tadyuh.dev"><img src="assets/crypto-film.webp" alt="Crypto Scam Response: trace stolen crypto across wallets in a 3D city" /></a>
-
-### [Crypto Scam Response](https://crypto-training.tadyuh.dev)
-
-3D training game: trace, freeze and recover stolen crypto across wallets and exchanges. Grew out of an exercise I built for a police training on crypto crime.
-
-`Three.js` `React Three Fiber` `TypeScript`
-
-[Live](https://crypto-training.tadyuh.dev)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/tadyuh76/study247"><img src="assets/study247.webp" alt="Study247 real-time study rooms" /></a>
-
-### [Study247](https://github.com/tadyuh76/study247)
-
-Real-time study rooms app for students. **Second Prize** at the National Youth IT Contest and the HCMC Science & Engineering Fair (2023).
-
-`Flutter` `Firebase` `Riverpod`
-
-[Source](https://github.com/tadyuh76/study247)
-
-</td>
-</tr>
 </table>
 
 **Open-source Claude Code skills:** [Premium Film](https://github.com/tadyuh76/premium-film-skill) (fact-checked films with narration and music), [Slide Deck](https://github.com/tadyuh76/slide-deck-skill) (talk decks with an editable PowerPoint), [Toon Video](https://github.com/tadyuh76/toon-video-making) (short cartoon explainers) and [Báo cáo tiếng Việt](https://github.com/tadyuh76/bao-cao-tieng-viet) (clear Vietnamese tech reports).
@@ -178,15 +150,14 @@ Vietnam's free, non-profit community fighting online scams.
 
 `Next.js` `PostgreSQL` `Drizzle` `Remotion` `Three.js`
 
-**Films**
+**Game and films**
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://tadyuh.dev/media/films/cld.mp4"><img src="assets/cld-brand.webp" alt="The Chống Lừa Đảo mark over Ho Chi Minh City at night" /></a><br /><b><a href="https://tadyuh.dev/media/films/cld.mp4">The Chống Lừa Đảo story</a></b><br /><sub>Brand film, designed and animated in code, 3:50</sub></td>
-<td width="50%" valign="top"><a href="https://tadyuh.dev/media/films/crypto-training.mp4"><img src="assets/cld-crypto-training.webp" alt="Bitcoin's first block lighting up a chain of blocks" /></a><br /><b><a href="https://tadyuh.dev/media/films/crypto-training.mp4">Crypto crime investigation training</a></b><br /><sub>Opening film for a police training, English subtitles, 7:49</sub></td>
+<td width="33%" valign="top"><a href="https://crypto-training.tadyuh.dev"><img src="assets/crypto-film.webp" alt="Crypto Scam Response: trace stolen crypto across wallets in a 3D city" /></a><br /><b><a href="https://crypto-training.tadyuh.dev">Crypto Scam Response</a></b><br /><sub>3D game: trace, freeze and recover stolen crypto</sub></td>
+<td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/crypto-training.mp4"><img src="assets/cld-crypto-training.webp" alt="Bitcoin's first block lighting up a chain of blocks" /></a><br /><b><a href="https://tadyuh.dev/media/films/crypto-training.mp4">Crypto crime investigation training</a></b><br /><sub>Opening film for a police training, 7:49</sub></td>
+<td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/cld.mp4"><img src="assets/cld-brand.webp" alt="The Chống Lừa Đảo mark over Ho Chi Minh City at night" /></a><br /><b><a href="https://tadyuh.dev/media/films/cld.mp4">The Chống Lừa Đảo story</a></b><br /><sub>Brand film, designed and animated in code, 3:50</sub></td>
 </tr>
-</table>
-<table>
 <tr>
 <td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/darksword-en.mp4"><img src="assets/cld-darksword.webp" alt="A cartoon iPhone owner warned that private photos may have leaked" /></a><br /><b><a href="https://tadyuh.dev/media/films/darksword-en.mp4">Coruna and DarkSword iPhone alert</a></b><br /><sub>Public warning film with Hiếu PC, 1:00</sub></td>
 <td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/scam-link.mp4"><img src="assets/cld-scam-link.webp" alt="A suspicious link checked on chongluadao.vn" /></a><br /><b><a href="https://tadyuh.dev/media/films/scam-link.mp4">Scam link interception</a></b><br /><sub>Live demo film for Hiếu PC's talk, 1:00</sub></td>
