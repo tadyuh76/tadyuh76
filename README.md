@@ -143,7 +143,7 @@ Android app that flags scam calls on the phone and fact-checks news with a shake
 
 Vietnam's free, non-profit community fighting online scams.
 
-- Built **Security Checklist**, a bilingual web app that walks people through 115 security steps in 12 categories, with progress tracking and achievements.
+- Built **[Security Checklist](https://baovethongtin.com/vi)** (Bảo Vệ Thông Tin), a bilingual web app that walks people through 115 security steps in 12 categories, with progress tracking and achievements.
 - For **[CyberZ](https://cyberz.tapchianninhmang.vn)**, a student online-safety video contest: built the [Real or Fake](https://thatgia.chongluadao.vn) database behind its Quick Test, and the scoring engine that tracks every submitted TikTok video's public numbers and ranks participants.
 - For a police crypto-crime investigation training (Hanoi, Nov 2026): made the [opening film](https://tadyuh.dev/media/films/crypto-training.mp4) and stage backdrop, built the speakers' slide decks, and built the 3D tabletop exercise that became [Crypto Scam Response](https://crypto-training.tadyuh.dev).
 - Help run the community's events and anti-scam training.
