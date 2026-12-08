@@ -4,7 +4,7 @@
 
 **Product Engineer** in Ho Chi Minh City, Vietnam
 
-I build products end to end, from the first commit to real users. I lead engineering at [Lumist](https://lumist.ai), an AI SAT-prep platform with 10,000+ student sign-ups, and build threat-intelligence products at [CyPeace](https://tip.cypeace.net) for banks and enterprises.
+I build products end to end, from the first commit to real users. I lead engineering at [Lumist](https://lumist.ai), an AI SAT-prep platform with 10,000+ student sign-ups, and build threat-intelligence products at [CyPeace](https://tip.cypeace.net/en) for banks and enterprises.
 
 <a href="https://tadyuh.dev"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="36"></a>&nbsp;
 <a href="https://linkedin.com/in/huongdathuy"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="36"></a>&nbsp;
@@ -45,7 +45,7 @@ I build products end to end, from the first commit to real users. I lead enginee
 
 ### <img src="assets/cypeace-logo.webp" height="24" align="absmiddle" alt="" /> CyPeace | Full-stack AI Product Engineer
 
-`Mar 2026 – Present` &nbsp; [tip.cypeace.net](https://tip.cypeace.net)
+`Mar 2026 – Present` &nbsp; [tip.cypeace.net](https://tip.cypeace.net/en)
 
 - Build and operate a threat-intelligence platform for banks and enterprises with founder **Ngô Minh Hiếu (Hiếu PC)**, owning **6 product modules** end to end, from FastAPI APIs to SolidJS pages.
 - Rebuilt leak search over **1B+ torrent file paths** with ClickHouse and Redis: from 60–100 s timeouts to **about 100&nbsp;ms**.
@@ -57,13 +57,13 @@ I build products end to end, from the first commit to real users. I lead enginee
 <table>
 <tr>
 <td width="50%"><a href="https://lumist.ai"><img src="assets/lumist-film.webp" alt="Learn with Lumi: the AI voice tutor explains and draws an SAT question" /></a></td>
-<td width="50%"><a href="https://tip.cypeace.net"><img src="assets/cypeace-film.webp" alt="CyPeace TI Platform: leak alerts, threat feeds, ransomware tracking and VIP protection" /></a></td>
+<td width="50%"><a href="https://tip.cypeace.net/en"><img src="assets/cypeace-film.webp" alt="CyPeace TI Platform: leak alerts, threat feeds, ransomware tracking and VIP protection" /></a></td>
 </tr>
 </table>
 
 ### <img src="assets/ueh-logo.webp" height="24" align="absmiddle" alt="" /> University of Economics Ho Chi Minh City | Frontend Developer Intern
 
-`Jan 2025 – Apr 2025` &nbsp; [ueh.edu.vn](https://www.ueh.edu.vn)
+`Jan 2025 – Apr 2025` &nbsp; [ueh.edu.vn](https://www.ueh.edu.vn/en)
 
 - Redesigned **2 official [admissions portals](https://tuyensinh.ueh.edu.vn)** for the 2025 cycle and updated the UEH College of Business site.
 - UI/UX-tested the university's AI chatbot and analysed student Facebook groups to shape what the portals say.
@@ -139,11 +139,11 @@ Android app that flags scam calls on the phone and fact-checks news with a shake
 
 ## <img src="assets/chongluadao-logo.webp" height="26" align="absmiddle" alt="" /> Community: Chống Lừa Đảo
 
-`Sep 2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
+`Sep 2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn/en)
 
 Vietnam's free, non-profit community fighting online scams.
 
-- Built **[Security Checklist](https://baovethongtin.com/vi)** (Bảo Vệ Thông Tin), a bilingual web app that walks people through 115 security steps in 12 categories, with progress tracking and achievements.
+- Built **[Security Checklist](https://baovethongtin.com/en)** (Bảo Vệ Thông Tin), a bilingual web app that walks people through 115 security steps in 12 categories, with progress tracking and achievements.
 - For **[CyberZ](https://cyberz.tapchianninhmang.vn)**, a student online-safety video contest: built the [Real or Fake](https://thatgia.chongluadao.vn) database behind its Quick Test, and the scoring engine that tracks every submitted TikTok video's public numbers and ranks participants.
 - For a police crypto-crime investigation training (Hanoi, Nov 2026): made the [opening film](https://tadyuh.dev/media/films/crypto-training.mp4) and stage backdrop, built the speakers' slide decks, and built the 3D tabletop exercise that became [Crypto Scam Response](https://crypto-training.tadyuh.dev).
 - Help run the community's events and anti-scam training.
