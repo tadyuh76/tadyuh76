@@ -178,7 +178,7 @@ Real-time study rooms app for students. **Second Prize** at the National Youth I
 ## Research
 
 **Comparative Analysis of Greedy Best-First Search, A\* Search, and Grey Wolf Optimizer for Flood Evacuation Route Optimization in Ho Chi Minh City**
-*ICDAM 2026 (Springer)*. I led the research team and am the paper's second author.
+*ICDAM 2026 (Springer)*. I led the research team, setting the research direction and building the codebase.
 
 ---
 
