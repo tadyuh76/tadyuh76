@@ -4,16 +4,25 @@
 
 **Product Engineer** in Ho Chi Minh City, Vietnam
 
-I build products end to end, from the first commit to real users. I lead engineering at [Lumist](https://lumist.ai), an AI SAT-prep platform with 10,000+ student sign-ups, and built threat-intelligence products at [CyPeace](https://tip.cypeace.net) for banks and enterprises.
+I build products end to end, from the first commit to real users. I lead engineering at [Lumist](https://lumist.ai), an AI SAT-prep platform with 10,000+ student sign-ups, and build threat-intelligence products at [CyPeace](https://tip.cypeace.net) for banks and enterprises.
 
 <a href="https://tadyuh.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://linkedin.com/in/huongdathuy"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:huongdathuy76@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-<br />
-<br />
+</div>
 
-<img alt="Go, TypeScript, Python, React, Next.js, SolidJS, Tailwind CSS, PostgreSQL, Redis, Docker, AWS, Cloudflare, Flutter, FastAPI" src="https://skillicons.dev/icons?i=go,ts,py,react,nextjs,solidjs,tailwind,postgres,redis,docker,aws,cloudflare,flutter,fastapi&perline=14" />
+---
+
+## Tech Stack
+
+<div align="center">
+
+<table>
+<tr><td align="center" width="110"><img src="assets/tech/go.svg" height="36" alt="Go"><br><sub>Go</sub></td><td align="center" width="110"><img src="assets/tech/typescript.svg" height="36" alt="TypeScript"><br><sub>TypeScript</sub></td><td align="center" width="110"><img src="assets/tech/python.svg" height="36" alt="Python"><br><sub>Python</sub></td><td align="center" width="110"><img src="assets/tech/react.svg" height="36" alt="React"><br><sub>React</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/nextjs-dark.svg"><img src="assets/tech/nextjs.svg" height="36" alt="Next.js"></picture><br><sub>Next.js</sub></td><td align="center" width="110"><img src="assets/tech/solidjs.svg" height="36" alt="SolidJS"><br><sub>SolidJS</sub></td><td align="center" width="110"><img src="assets/tech/tailwindcss.svg" height="36" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td></tr>
+<tr><td align="center" width="110"><img src="assets/tech/vuejs.svg" height="36" alt="Vue.js"><br><sub>Vue.js</sub></td><td align="center" width="110"><img src="assets/tech/flutter.svg" height="36" alt="Flutter"><br><sub>Flutter</sub></td><td align="center" width="110"><img src="assets/tech/fastapi.svg" height="36" alt="FastAPI"><br><sub>FastAPI</sub></td><td align="center" width="110"><img src="assets/tech/postgresql.svg" height="36" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td><td align="center" width="110"><img src="assets/tech/supabase.svg" height="36" alt="Supabase"><br><sub>Supabase</sub></td><td align="center" width="110"><img src="assets/tech/redis.svg" height="36" alt="Redis"><br><sub>Redis</sub></td><td align="center" width="110"><img src="assets/tech/clickhouse.svg" height="36" alt="ClickHouse"><br><sub>ClickHouse</sub></td></tr>
+<tr><td align="center" width="110"><img src="assets/tech/docker.svg" height="36" alt="Docker"><br><sub>Docker</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/aws-dark.svg"><img src="assets/tech/aws.svg" height="36" alt="AWS"></picture><br><sub>AWS</sub></td><td align="center" width="110"><img src="assets/tech/cloudflare.svg" height="36" alt="Cloudflare"><br><sub>Cloudflare</sub></td><td align="center" width="110"><img src="assets/tech/githubactions.svg" height="36" alt="GitHub Actions"><br><sub>GitHub Actions</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/vercel-dark.svg"><img src="assets/tech/vercel.svg" height="36" alt="Vercel AI SDK"></picture><br><sub>Vercel AI SDK</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/openrouter-dark.svg"><img src="assets/tech/openrouter.svg" height="36" alt="OpenRouter"></picture><br><sub>OpenRouter</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/resend-dark.svg"><img src="assets/tech/resend.svg" height="36" alt="Resend"></picture><br><sub>Resend</sub></td></tr>
+</table>
 
 </div>
 
@@ -34,11 +43,11 @@ I build products end to end, from the first commit to real users. I lead enginee
 
 `Go` `TypeScript` `React` `Next.js` `PostgreSQL` `Docker` `Cloudflare` `Stripe`
 
-### <img src="assets/cypeace-logo.webp" height="24" align="absmiddle" alt="" /> CyPeace | Product Engineer
+### <img src="assets/cypeace-logo.webp" height="24" align="absmiddle" alt="" /> CyPeace | Full-stack AI Product Engineer
 
-`Mar 2026 – Jul 2026` &nbsp; [tip.cypeace.net](https://tip.cypeace.net)
+`Mar 2026 – Present` &nbsp; [tip.cypeace.net](https://tip.cypeace.net)
 
-- Built and operated a threat-intelligence platform for banks and enterprises with founder **Ngô Minh Hiếu (Hiếu PC)**, owning **6 product modules** end to end, from FastAPI APIs to SolidJS pages.
+- Build and operate a threat-intelligence platform for banks and enterprises with founder **Ngô Minh Hiếu (Hiếu PC)**, owning **6 product modules** end to end, from FastAPI APIs to SolidJS pages.
 - Rebuilt leak search over **1B+ torrent file paths** with ClickHouse and Redis: from 60–100 s timeouts to **about 100&nbsp;ms**.
 - Built real-time threat alerts fed by **12 microservices**: in-app, email, Slack, Discord and Telegram, with retries and a daily digest.
 - Enhanced the AI investigation agent so every run ends in a full report, with automatic threat-indicator lookups and credential redaction.
@@ -47,18 +56,10 @@ I build products end to end, from the first commit to real users. I lead enginee
 
 <table>
 <tr>
-<td width="50%"><a href="https://lumist.ai"><img src="assets/lumist.webp" alt="Lumist learner app home screen" /></a></td>
-<td width="50%"><a href="https://tip.cypeace.net"><img src="assets/cypeace.webp" alt="CyPeace TI Platform: connect every signal, investigate every threat" /></a></td>
+<td width="50%"><a href="https://lumist.ai"><img src="assets/lumist-film.webp" alt="Learn with Lumi: the AI voice tutor explains and draws an SAT question" /></a></td>
+<td width="50%"><a href="https://tip.cypeace.net"><img src="assets/cypeace-film.webp" alt="CyPeace TI Platform: leak alerts, threat feeds, ransomware tracking and VIP protection" /></a></td>
 </tr>
 </table>
-
-### <img src="assets/chongluadao-logo.webp" height="24" align="absmiddle" alt="" /> Chống Lừa Đảo (ChongLuaDao)
-
-`2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
-
-- Build websites, tools, games and films for Vietnam's free, non-profit community fighting online scams, its partners and the police.
-- Made the community's brand film, a public iPhone security warning with Hiếu PC and the opening film for a police training on crypto crime.
-- Help run the community's events and anti-scam training.
 
 ### <img src="assets/ueh-logo.webp" height="24" align="absmiddle" alt="" /> University of Economics Ho Chi Minh City | Frontend Developer Intern
 
@@ -77,7 +78,7 @@ I build products end to end, from the first commit to real users. I lead enginee
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://unical.tadyuh.dev"><img src="assets/unical.webp" alt="UniCal: classes, exams and deadlines in one calendar" /></a>
+<a href="https://unical.tadyuh.dev"><img src="assets/unical-film.webp" alt="UniCal: classes, exams and deadlines in one calendar" /></a>
 
 ### [UniCal](https://unical.tadyuh.dev)
 
@@ -90,7 +91,7 @@ Chrome extension that keeps UEH classes, exams and LMS deadlines synced to Googl
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/tadyuh76/agent-deck"><img src="assets/agent-deck.webp" alt="Agent Deck running six coding sessions side by side" /></a>
+<a href="https://github.com/tadyuh76/agent-deck"><img src="assets/agent-deck-film.webp" alt="Agent Deck running six coding sessions side by side" /></a>
 
 ### [Agent Deck](https://github.com/tadyuh76/agent-deck)
 
@@ -133,7 +134,7 @@ Android app that flags scam calls on the phone and fact-checks news with a shake
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://crypto-training.tadyuh.dev"><img src="assets/crypto-scam-response.webp" alt="Crypto Scam Response: trace stolen crypto across wallets in a 3D city" /></a>
+<a href="https://crypto-training.tadyuh.dev"><img src="assets/crypto-film.webp" alt="Crypto Scam Response: trace stolen crypto across wallets in a 3D city" /></a>
 
 ### [Crypto Scam Response](https://crypto-training.tadyuh.dev)
 
@@ -161,6 +162,16 @@ Real-time study rooms app for students. **Second Prize** at the National Youth I
 </table>
 
 **Open-source Claude Code skills:** [Premium Film](https://github.com/tadyuh76/premium-film-skill) (fact-checked films with narration and music), [Slide Deck](https://github.com/tadyuh76/slide-deck-skill) (talk decks with an editable PowerPoint), [Toon Video](https://github.com/tadyuh76/toon-video-making) (short cartoon explainers) and [Báo cáo tiếng Việt](https://github.com/tadyuh76/bao-cao-tieng-viet) (clear Vietnamese tech reports).
+
+---
+
+## <img src="assets/chongluadao-logo.webp" height="26" align="absmiddle" alt="" /> Community: Chống Lừa Đảo
+
+`2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
+
+- Build websites, tools, games and films for Vietnam's free, non-profit community fighting online scams, its partners and the police.
+- Made the community's brand film, a public iPhone security warning with Hiếu PC and the opening film for a police training on crypto crime.
+- Help run the community's events and anti-scam training.
 
 ---
 
