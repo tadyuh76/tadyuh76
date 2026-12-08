@@ -6,9 +6,9 @@
 
 I build products end to end, from the first commit to real users. I lead engineering at [Lumist](https://lumist.ai), an AI SAT-prep platform with 10,000+ student sign-ups, and build threat-intelligence products at [CyPeace](https://tip.cypeace.net) for banks and enterprises.
 
-<a href="https://tadyuh.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-<a href="https://linkedin.com/in/huongdathuy"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:huongdathuy76@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://tadyuh.dev"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="36"></a>&nbsp;
+<a href="https://linkedin.com/in/huongdathuy"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="36"></a>&nbsp;
+<a href="mailto:huongdathuy76@gmail.com"><img alt="Email" src="assets/btn-email.svg" height="36"></a>
 
 </div>
 
@@ -169,9 +169,30 @@ Real-time study rooms app for students. **Second Prize** at the National Youth I
 
 `Sep 2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
 
-- Build websites, tools, games and films for Vietnam's free, non-profit community fighting online scams, its partners and the police.
-- Made the community's brand film, a public iPhone security warning with Hiếu PC and the opening film for a police training on crypto crime.
+Vietnam's free, non-profit community fighting online scams.
+
+- Built **Security Checklist**, a bilingual web app that walks people through 115 security steps in 12 categories, with progress tracking and achievements.
+- For **CyberZ**, a student online-safety video contest: built the Real or Fake database behind its Quick Test, and the scoring engine that tracks every submitted TikTok video's public numbers and ranks participants.
+- For a police crypto-crime investigation training (Hanoi, Nov 2026): made the opening film and stage backdrop, built the speakers' slide decks, and built the 3D tabletop exercise that became [Crypto Scam Response](https://crypto-training.tadyuh.dev).
 - Help run the community's events and anti-scam training.
+
+`Next.js` `PostgreSQL` `Drizzle` `Remotion` `Three.js`
+
+**Films**
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://tadyuh.dev/media/films/cld.mp4"><img src="assets/cld-brand.webp" alt="The Chống Lừa Đảo mark over Ho Chi Minh City at night" /></a><br /><b><a href="https://tadyuh.dev/media/films/cld.mp4">The Chống Lừa Đảo story</a></b><br /><sub>Brand film, designed and animated in code, 3:50</sub></td>
+<td width="50%" valign="top"><a href="https://tadyuh.dev/media/films/crypto-training.mp4"><img src="assets/cld-crypto-training.webp" alt="Bitcoin's first block lighting up a chain of blocks" /></a><br /><b><a href="https://tadyuh.dev/media/films/crypto-training.mp4">Crypto crime investigation training</a></b><br /><sub>Opening film for a police training, English subtitles, 7:49</sub></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/darksword-en.mp4"><img src="assets/cld-darksword.webp" alt="A cartoon iPhone owner warned that private photos may have leaked" /></a><br /><b><a href="https://tadyuh.dev/media/films/darksword-en.mp4">Coruna and DarkSword iPhone alert</a></b><br /><sub>Public warning film with Hiếu PC, 1:00</sub></td>
+<td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/scam-link.mp4"><img src="assets/cld-scam-link.webp" alt="A suspicious link checked on chongluadao.vn" /></a><br /><b><a href="https://tadyuh.dev/media/films/scam-link.mp4">Scam link interception</a></b><br /><sub>Live demo film for Hiếu PC's talk, 1:00</sub></td>
+<td width="33%" valign="top"><a href="https://tadyuh.dev/media/films/cand.mp4"><img src="assets/cld-cand.webp" alt="Workshop title card in gold on burgundy" /></a><br /><b><a href="https://tadyuh.dev/media/films/cand.mp4">Data & Digital Technology workshop</a></b><br /><sub>Opening film for Cục Truyền thông CAND, 2:19</sub></td>
+</tr>
+</table>
 
 ---
 
