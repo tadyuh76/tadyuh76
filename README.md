@@ -167,7 +167,7 @@ Real-time study rooms app for students. **Second Prize** at the National Youth I
 
 ## <img src="assets/chongluadao-logo.webp" height="26" align="absmiddle" alt="" /> Community: Chống Lừa Đảo
 
-`2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
+`Sep 2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
 
 - Build websites, tools, games and films for Vietnam's free, non-profit community fighting online scams, its partners and the police.
 - Made the community's brand film, a public iPhone security warning with Hiếu PC and the opening film for a police training on crypto crime.
