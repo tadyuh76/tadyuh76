@@ -52,6 +52,23 @@ I build products end to end, from the first commit to real users. I lead enginee
 </tr>
 </table>
 
+### <img src="assets/chongluadao-logo.webp" height="24" align="absmiddle" alt="" /> Chống Lừa Đảo (ChongLuaDao)
+
+`2026 – Present` &nbsp; [chongluadao.vn](https://chongluadao.vn)
+
+- Build websites, tools, games and films for Vietnam's free, non-profit community fighting online scams, its partners and the police.
+- Made the community's brand film, a public iPhone security warning with Hiếu PC and the opening film for a police training on crypto crime.
+- Help run the community's events and anti-scam training.
+
+### <img src="assets/ueh-logo.webp" height="24" align="absmiddle" alt="" /> University of Economics Ho Chi Minh City | Frontend Developer Intern
+
+`Jan 2025 – Apr 2025` &nbsp; [ueh.edu.vn](https://www.ueh.edu.vn)
+
+- Redesigned **2 official admissions portals** for the 2025 cycle and updated the UEH College of Business site.
+- UI/UX-tested the university's AI chatbot and analysed student Facebook groups to shape what the portals say.
+
+`WordPress` `HTML` `CSS` `jQuery` `Figma`
+
 ---
 
 ## Projects
@@ -150,10 +167,7 @@ Real-time study rooms app for students. **Second Prize** at the National Youth I
 ## Research
 
 **Comparative Analysis of Greedy Best-First Search, A\* Search, and Grey Wolf Optimizer for Flood Evacuation Route Optimization in Ho Chi Minh City**
-*ICDAM 2026 (Springer), second author*
-
-- Wrote most of the code: an 85,126-node road graph of Ho Chi Minh City, 120 shelters and 6 flood scenarios.
-- Grey Wolf Optimizer planned full evacuations in 5–26 s, against up to 3,891 s for A\*.
+*ICDAM 2026 (Springer)*. I led the research team and am the paper's second author.
 
 ---
 
