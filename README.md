@@ -106,7 +106,7 @@ Mac app, built on the open-source agent-deck, that runs 6 Claude Code or Codex s
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://guardian-palm.vercel.app"><img src="assets/guardian-palm.webp" alt="Guardian Palm turns customer reviews into ranked priorities" /></a>
+<a href="https://guardian-palm.vercel.app"><img src="assets/guardian-palm-film.webp" alt="Guardian Palm: import a review export, see the top problems, drill into the evidence" /></a>
 
 ### [Guardian Palm](https://guardian-palm.vercel.app)
 
@@ -119,7 +119,7 @@ AI voice-of-customer tool that maps any review export, redacts personal data and
 </td>
 <td width="50%" valign="top">
 
-<a href="https://devpost.com/software/checkvar"><img src="assets/checkvar.webp" alt="CheckVar flags a scam call" /></a>
+<a href="https://devpost.com/software/checkvar"><img src="assets/checkvar-film.webp" alt="CheckVar: shake the phone to fact-check a post, and a live warning during a scam call" /></a>
 
 ### [CheckVar](https://devpost.com/software/checkvar)
 
